@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Vitamix Professional — Engineered to blend.</title>
+  <meta name="description" content="The professional kitchen's favorite, refined for your own. Two-point-two horsepower, ten variable speeds, seven-year warranty." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200..700;1,9..144,200..700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 1. LOADER -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-brand">
+        <span class="loader-mark">V</span>
+        <span class="loader-wordmark">Vitamix</span>
+      </div>
+      <div class="loader-track">
+        <div id="loader-bar"></div>
+      </div>
+      <div class="loader-meta">
+        <span class="loader-label">Preparing experience</span>
+        <span id="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HEADER -->
+  <header class="site-header">
+    <a href="#" class="header-brand">
+      <span class="header-mark">V</span>
+      <span class="header-word">Vitamix</span>
+    </a>
+    <nav class="header-nav">
+      <a href="#specs">Specs</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#buy" class="header-cta">Buy</a>
+    </nav>
+  </header>
+
+  <!-- 3. HERO -->
+  <section class="hero-standalone">
+    <div class="hero-inner">
+      <span class="section-label hero-label">Vitamix Professional Series</span>
+      <h1 class="hero-heading">
+        <span class="word"><span>Engineered</span></span>
+        <span class="word"><span>to</span></span>
+        <span class="word"><span>blend.</span></span>
+      </h1>
+      <p class="hero-tagline">The professional kitchen's favorite, refined for your own. Seven years of warranty behind every rotation.</p>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-word">Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- 4. CANVAS (product) -->
+  <div class="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- 5. DARK OVERLAY (left-weighted vignette) -->
+  <div id="dark-overlay" aria-hidden="true"></div>
+
+  <!-- 6. MARQUEE (ghosted texture behind product) -->
+  <div class="marquee-wrap" aria-hidden="true" data-scroll-speed="-22">
+    <div class="marquee-text">Engineered&nbsp;·&nbsp;Crafted&nbsp;·&nbsp;Relentless&nbsp;·&nbsp;2.2&nbsp;HP&nbsp;·&nbsp;Engineered&nbsp;·&nbsp;Crafted&nbsp;·&nbsp;Relentless&nbsp;·&nbsp;2.2&nbsp;HP&nbsp;·&nbsp;Engineered&nbsp;·&nbsp;Crafted&nbsp;·&nbsp;Relentless&nbsp;·&nbsp;2.2&nbsp;HP&nbsp;·&nbsp;</div>
+  </div>
+
+  <!-- 7. SCROLL CONTAINER -->
+  <main id="scroll-container">
+
+    <!-- 01 POWER -->
+    <section class="scroll-section section-content align-left anchor-mid"
+             data-enter="8" data-leave="22" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">01 — Power</span>
+        <h2 class="section-heading">Two-point-two peak horsepower.</h2>
+        <p class="section-body">An aircraft-grade motor drives the blades at thirty-seven thousand revolutions per minute — fast enough to heat water to steam through pure friction, quiet enough to belong on your countertop.</p>
+        <blockquote class="pull-quote">Power without noise is the rarest engineering.</blockquote>
+      </div>
+    </section>
+
+    <!-- 02 PRECISION -->
+    <section class="scroll-section section-content align-left anchor-mid"
+             data-enter="24" data-leave="38" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">02 — Precision</span>
+        <h2 class="section-heading">Ten speeds. Infinite texture.</h2>
+        <p class="section-body">From a coarse chop at low speed to silken emulsion at full tilt. The variable dial lets you sculpt texture the way a chef controls a flame — fluent, deliberate, by feel.</p>
+        <blockquote class="pull-quote">Control is a sense you develop, not a setting you switch.</blockquote>
+      </div>
+    </section>
+
+    <!-- 03 CRAFTSMANSHIP -->
+    <section class="scroll-section section-content align-left anchor-mid"
+             data-enter="40" data-leave="54" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">03 — Craftsmanship</span>
+        <h2 class="section-heading">Hardened, not hollow.</h2>
+        <p class="section-body">Each jar is cut from a single billet of BPA-free copolyester. Blades are laser-balanced to the hundredth of a gram. You'll feel the difference the first time you lift it.</p>
+        <blockquote class="pull-quote">A tool you pass down, not replace.</blockquote>
+      </div>
+    </section>
+
+    <!-- 04 STATS -->
+    <section class="scroll-section section-content align-left anchor-mid"
+             data-enter="56" data-leave="70" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">04 — By the numbers</span>
+        <div class="stats-list">
+          <div class="stat">
+            <span class="stat-number" data-value="2.2" data-decimals="1">0</span>
+            <span class="stat-label">Peak horsepower</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="37000" data-decimals="0">0</span>
+            <span class="stat-label">Max blade RPM</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="10" data-decimals="0">0</span>
+            <span class="stat-label">Variable speeds</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="7" data-decimals="0">0</span>
+            <span class="stat-label">Year full warranty</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 VERSATILITY -->
+    <section class="scroll-section section-content align-left anchor-mid"
+             data-enter="72" data-leave="84" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">05 — Versatility</span>
+        <h2 class="section-heading">One machine. Every consistency.</h2>
+        <p class="section-body">Smoothies at dawn. Hot soup from friction alone. Nut butters ground as fine as silk. Frozen desserts whipped in under a minute. No attachments to buy, no settings to learn.</p>
+        <blockquote class="pull-quote">Versatility is restraint, mastered over time.</blockquote>
+      </div>
+    </section>
+
+    <!-- 06 CTA -->
+    <section class="scroll-section section-cta align-left anchor-bottom"
+             data-enter="86" data-leave="100" data-animation="rotate-in"
+             data-persist="true" id="buy">
+      <div class="price-tag" aria-hidden="true">
+        <span class="price-currency">$</span><span class="price-amount">649</span>
+      </div>
+      <div class="section-inner">
+        <span class="section-label">06 — Own one</span>
+        <h2 class="section-heading">Yours, delivered Tuesday.</h2>
+        <p class="section-body">Ships free within two business days. Seven-year full warranty. Returns for any reason, no questions asked, within ninety days.</p>
+        <a href="#" class="cta-button">
+          <span class="cta-label">Order Vitamix Professional</span>
+          <span class="cta-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
